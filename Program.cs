@@ -16,7 +16,7 @@ namespace Assignment_5._2._4
             Console.ReadKey();
         }
 
-        static bool isPalindrome(string s)
+        static bool IsPalindrome(string s)
         {
             if (s.Length <= 3)
             {
@@ -24,7 +24,7 @@ namespace Assignment_5._2._4
             }
             if (String.Equals(s[0], s[s.Length-1]))
             {
-                return isPalindrome(s.Substring(1, s.Length-2));
+                return IsPalindrome(s.Substring(1, s.Length-2));
             }
             else
             {
@@ -34,7 +34,7 @@ namespace Assignment_5._2._4
         static void PrintOutput(string input)
         {
             Console.Write($"Checking if {input} is a Palindrome: ");
-            Console.WriteLine(isPalindrome(input));
+            Console.WriteLine(IsPalindrome(input));
         }
     }
 }
